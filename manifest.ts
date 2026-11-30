@@ -14,7 +14,7 @@ import PromptSurveyWorkflow from "./workflows/prompt_survey.ts";
 export default Manifest({
   name: "Simple Survey",
   description: "Gather input and ideas at the press of a reacji",
-  icon: "assets/default_new_app_icon.png",
+  icon: "assets/icon.png",
   externalAuthProviders: [GoogleProvider],
   datastores: [SurveyDatastore],
   workflows: [
